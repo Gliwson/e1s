@@ -16,3 +16,12 @@ W najbliższym czasie rabaty naliczane będą następująco:
 W dotychczasowym rozwiązaniu należy zmienić metodę rabatowania. Od teraz rabat powinien być liczony następująco:
 * jeśli cena produktu jest powyżej 2 000 zł naliczamy rabat 5%
 * produkty w przedziale cenowym 500 zł - 1999 zł rabat 3%
+
+## Uruchomienie
+
+```bash
+./mvnw spring-boot:run                      # profil dev (H2)
+DB_USERNAME=... DB_PASSWORD=... ./mvnw spring-boot:run -Pprod   # profil prod (MySQL)
+```
+
+Profil `prod` czyta dane dostępowe do bazy ze zmiennych środowiskowych `DB_URL` (opcjonalnie), `DB_USERNAME`, `DB_PASSWORD`.
