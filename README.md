@@ -16,3 +16,8 @@ W najbliższym czasie rabaty naliczane będą następująco:
 W dotychczasowym rozwiązaniu należy zmienić metodę rabatowania. Od teraz rabat powinien być liczony następująco:
 * jeśli cena produktu jest powyżej 2 000 zł naliczamy rabat 5%
 * produkty w przedziale cenowym 500 zł - 1999 zł rabat 3%
+
+## Uruchomienie
+* Testy: `mvn test` (JDK 8-21).
+* Profil `dev` (domyślny): baza H2 w pliku, `mvn spring-boot:run`, konsola H2: `/h2-console`.
+* Profil `prod` (MySQL): `mvn -Pprod package`, a następnie uruchomienie z zmiennymi środowiskowymi `DB_URL` (opcjonalnie), `DB_USERNAME` (domyślnie `root`) i `DB_PASSWORD` (wymagane) - hasło nie jest przechowywane w repozytorium.
